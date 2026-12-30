@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Trịnh Văn Thiên Phúc · Hồ sơ dự án phần mềm</title>
-<meta name="description" content="Từ website SLTECH đến công cụ xử lý ảnh bảo trì. Những quyết định, cách dùng AI và kết quả kiểm tra của Thiên Phúc.">
+<meta name="description" content="Website SLTECH, xử lý ảnh bảo trì và quy trình dựng, đăng video YouTube. Những quyết định, cách dùng AI và kết quả kiểm tra của Thiên Phúc.">
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
@@ -19,7 +19,7 @@
 </svg>
 <header><div class="wrap bar">
 <a class="name" href="#dau"><img src="assets/mark.svg" alt="" width="35" height="32">Thiên Phúc</a>
-<nav aria-label="Mục lục"><a href="#du-an">Dự án</a><a href="#cach-lam">Cách làm việc</a><a href="#mirror">Tại MIRROR</a></nav>
+<nav aria-label="Mục lục"><a href="#du-an">Dự án</a><a href="#video">Video &amp; AI</a><a href="#cach-lam">Cách làm việc</a><a href="#mirror">Tại MIRROR</a></nav>
 <a class="btn" href="Thien-Phuc-Phan-mem.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Tải PDF</a>
 </div></header>
 <main>
@@ -27,7 +27,7 @@
 <div class="bio">
 <div class="over">Hồ sơ phần mềm <i></i> MIRROR Future Diamond</div>
 <h1>Trịnh Văn Thiên Phúc</h1>
-<p>Em tốt nghiệp CNTT năm 2025, hướng lập trình web. Từ đó, em làm kỹ thuật hiện trường tại SLTECH. Bên cạnh việc thi công, em dùng kiến thức web và AI để làm lại website công ty, tự động hóa việc xếp ảnh bảo trì và thử nghiệm công cụ quản lý thiết bị.</p>
+<p>Em tốt nghiệp CNTT năm 2025, hướng lập trình web. Từ đó, em làm kỹ thuật hiện trường tại SLTECH. Em dùng kiến thức web và AI để làm lại website công ty và tự động xếp ảnh bảo trì. Ngoài giờ làm, em thử nghiệm quy trình dựng và đăng video lên YouTube.</p>
 <div class="actions"><a class="btn" href="#du-an">Xem dự án <svg aria-hidden="true"><use href="#down"/></svg></a><a class="textlink" href="https://thienphuc132003.github.io/Phuc-Portfolio/" target="_blank" rel="noopener">Portfolio cá nhân <svg aria-hidden="true"><use href="#out"/></svg></a></div>
 </div>
 <div class="jewel" aria-hidden="true"><div class="orbit"></div><img alt="" fetchpriority="high" src="assets/prism.webp"><span class="star"></span><span class="star tiny"></span></div>
@@ -72,7 +72,29 @@
 </div>
 </article>
 </section>
-<div class="folio print-only"><a href="https://thienphuc132003.github.io/MIRROR-Future-/">Xem hồ sơ trực tuyến và thử gom ảnh theo mã ↗</a> <span>01 / 02</span></div>
+<div class="folio print-only"><a href="https://thienphuc132003.github.io/MIRROR-Future-/">Xem hồ sơ trực tuyến và thử gom ảnh theo mã ↗</a> <span>01 / 03</span></div>
+<section id="video">
+<div class="tech">Dự án cá nhân · Python · Remotion · YouTube Data API</div>
+<h2>Từ ý tưởng đến video trên YouTube</h2>
+<div class="case">
+<figure class="cut"><img src="assets/video-timeline.svg" alt="Một bản dựng dài 29,6 giây gồm 10 cảnh, 24 đoạn phụ đề và 25 mốc hiệu ứng.">
+<figcaption>Trích từ dữ liệu dựng một video dọc 1080 × 1920, 30 khung hình/giây.</figcaption></figure>
+<div class="story">
+<p>Em dùng Antigravity và Codex để thử nhiều cách dựng video ngắn, từ nội dung lịch sử đến hoạt hình giải thích hiện tượng đời sống. Em định hướng cách kể, xem bản dựng và yêu cầu điều chỉnh. AI hỗ trợ nghiên cứu, soạn kịch bản, tạo giọng đọc và viết mã dựng phim.</p>
+<p><strong>Một lần em yêu cầu sửa.</strong> Ở giây thứ 6, giọng thuyết minh bỗng đổi sang giọng khác. Em yêu cầu giữ cùng một giọng xuyên suốt. Trong một bản khác, em phát hiện chữ “Hook” của kịch bản xuất hiện trên màn hình và yêu cầu bỏ khỏi bản dành cho người xem.</p>
+</div>
+</div>
+<div class="process pipeline">
+<div><h3>Dựng theo từng cảnh</h3><p>Em dùng Remotion để dựng hình theo thời gian đọc. Mỗi cảnh có mốc bắt đầu, kết thúc và hiệu ứng. Các công cụ Python hỗ trợ tạo phụ đề SRT và kiểm tra độ dài.</p></div>
+<div><h3>Đăng và hẹn giờ</h3><p>Em yêu cầu AI chạy quy trình đăng ngay hoặc hẹn giờ qua YouTube Data API. Mã video được lưu lại để đối chiếu khi cập nhật ảnh bìa, phụ đề và danh sách phát.</p></div>
+<div><h3>Rút kinh nghiệm cho tập sau</h3><p>Em yêu cầu so sánh lượt xem và lượt thích tại cùng mốc sau khi đăng, xem lại phần mở đầu và thử đổi nhịp kể nếu nhiều tập có cảnh quá giống nhau.</p></div>
+</div>
+<div class="count"><strong>102 video</strong><p>Nhật ký hai dự án ghi nhận 99 video dọc và 3 video ngang ở trạng thái công khai. Em đếm theo mã video riêng biệt, loại các bản đã xóa.</p></div>
+<div class="related"><h3>Hai hướng em đã thử thêm</h3>
+<p><strong>Video giới thiệu giải pháp cho SLTECH.</strong> Em muốn có thể sửa từng cảnh sau khi AI dựng. Bản thử giới thiệu hệ thống kiểm soát ra vào có video Full HD dài khoảng 87 giây, tệp dựng FCPXML và phụ đề riêng để tiếp tục chỉnh trong DaVinci Resolve.</p>
+<p><strong>Nội dung tiếng Anh.</strong> Em thử kể cùng một chủ đề về gói dùng thử miễn phí qua một video dài 9 phút 45 giây và hai video ngắn. Cả ba có mã tải lên, được tính riêng vì nhật ký chưa xác nhận trạng thái công khai.</p></div>
+</section>
+<div class="folio print-only">Trịnh Văn Thiên Phúc &nbsp; / &nbsp; Quy trình video với AI <span>02 / 03</span></div>
 <section id="thu">
 <h2>Bản thử và dự án khác</h2>
 <p class="hint">Mở từng dự án để xem phần em thực hiện và những gì còn cần kiểm chứng.</p>
@@ -98,10 +120,10 @@
 </section>
 <section id="mirror"><h2>Em có thể hỗ trợ gì tại MIRROR?</h2><div>
 <p>Em đề xuất vị trí <strong>hỗ trợ vận hành phần mềm và tự động hóa</strong>, tập trung kiểm tra website và giảm thao tác lặp lại cho đội tư vấn.</p>
-<p>Em sẽ thử đặt lịch đến Lounge trên điện thoại và máy tính bằng dữ liệu mẫu, đối chiếu giờ hẹn với phía tư vấn, ghi lại các bước gây lỗi và kiểm tra lại sau khi sửa.</p>
+<p>Em sẽ thử đặt lịch đến Lounge trên điện thoại và máy tính bằng dữ liệu mẫu, đối chiếu giờ hẹn với phía tư vấn, ghi lại các bước gây lỗi và kiểm tra lại sau khi sửa. Với đội nội dung, em có thể thử dựng video dọc từ tư liệu sản phẩm đã duyệt, đối chiếu hình ảnh và phụ đề trước khi trình duyệt.</p>
 <a class="btn" href="Thien-Phuc-Phan-mem.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Tải hồ sơ PDF</a></div>
 </section>
-<div class="folio print-only">Trịnh Văn Thiên Phúc &nbsp; / &nbsp; MIRROR Future Diamond <span>02 / 02</span></div>
+<div class="folio print-only">Trịnh Văn Thiên Phúc &nbsp; / &nbsp; MIRROR Future Diamond <span>03 / 03</span></div>
 </div>
 </main>
 <footer class="wrap"><a class="name" href="#dau"><img src="assets/mark.svg" alt="" width="30" height="28">Thiên Phúc</a><a class="textlink" href="#dau">Về đầu trang <svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#down"/></svg></a></footer>

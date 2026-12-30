@@ -51,3 +51,14 @@ summary{padding:9px 0 6px;font-size:13pt}
 #mirror h2{margin-bottom:8px}
 #mirror p{font-size:9.6pt}
 
+#video{break-before:page;border:none;padding:0}
+#video h2{margin:8px 0 17px}
+#video .case{display:flex;flex-direction:column;gap:14px}
+.cut{width:72%;margin:0 auto}
+.cut figcaption{display:block;font-size:9pt;margin-top:6px}
+.pipeline{margin:20px 0}
+.count{padding:15px 20px;gap:22px}
+.count strong{font-size:22pt}
+.related h3{font-size:14pt;margin:21px 0 10px}
+.related p+p{margin-top:8px}
+
