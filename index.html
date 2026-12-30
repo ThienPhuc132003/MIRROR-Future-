@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Trịnh Văn Thiên Phúc · Hồ sơ dự án phần mềm</title>
+<meta name="description" content="Từ website SLTECH đến công cụ xử lý ảnh bảo trì. Những quyết định, cách dùng AI và kết quả kiểm tra của Thiên Phúc.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="print.css" media="print">
+</head>
+<body id="dau">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="name" href="#dau"><img src="assets/mark.svg" alt="" width="35" height="32">Thiên Phúc</a>
+<nav aria-label="Mục lục"><a href="#du-an">Dự án</a><a href="#cach-lam">Cách làm việc</a><a href="#mirror">Tại MIRROR</a></nav>
+<a class="btn" href="Thien-Phuc-Phan-mem.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Tải PDF</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap intro">
+<div class="bio">
+<div class="over">Hồ sơ phần mềm <i></i> MIRROR Future Diamond</div>
+<h1>Trịnh Văn Thiên Phúc</h1>
+<p>Em tốt nghiệp CNTT năm 2025, hướng lập trình web. Từ đó, em làm kỹ thuật hiện trường tại SLTECH. Bên cạnh việc thi công, em dùng kiến thức web và AI để làm lại website công ty, tự động hóa việc xếp ảnh bảo trì và thử nghiệm công cụ quản lý thiết bị.</p>
+<div class="actions"><a class="btn" href="#du-an">Xem dự án <svg aria-hidden="true"><use href="#down"/></svg></a><a class="textlink" href="https://thienphuc132003.github.io/Phuc-Portfolio/" target="_blank" rel="noopener">Portfolio cá nhân <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+</div>
+<div class="jewel" aria-hidden="true"><div class="orbit"></div><img alt="" fetchpriority="high" src="assets/prism.webp"><span class="star"></span><span class="star tiny"></span></div>
+</div></section>
+<div class="wrap">
+<section id="du-an">
+<h2>Dự án đã dùng trong công việc</h2>
+<article class="case">
+<figure class="screen">
+<div class="window"><div class="url"><b></b>sltech.vn</div><img src="assets/sltech.webp" alt="Trang chủ SLTECH với danh mục giải pháp công nghệ" width="1440" height="900"></div>
+</figure>
+<div class="story">
+<div class="tech">React · TypeScript · Cloudflare</div>
+<h3>Website SLTECH</h3>
+<p>Em được giao làm lại toàn bộ website và vẫn cập nhật thường xuyên. Khách có thể xem giải pháp, tìm sản phẩm và gửi yêu cầu báo giá. Nhân viên theo dõi yêu cầu trên trang quản trị.</p>
+<p><strong>Phần em quyết định.</strong> Em chọn bố cục, hình ảnh và cách hiển thị danh mục sản phẩm. Khi thử trên điện thoại, em thấy nút sao chép số liên hệ chiếm chỗ nên yêu cầu giữ biểu tượng gọi điện trên màn hình nhỏ.</p>
+<p><strong>Phần AI hỗ trợ.</strong> Em dùng Codex và Antigravity để viết mã, rà lỗi và chạy kiểm thử. Em kiểm tra cả trang khách xem lẫn trang quản trị, nơi em phát hiện lỗi cập nhật ảnh sản phẩm.</p>
+<a class="textlink" href="https://sltech.vn/" target="_blank" rel="noopener">Mở website SLTECH <svg aria-hidden="true"><use href="#out"/></svg></a>
+</div>
+</article>
+<article class="case reverse">
+<figure class="ocr">
+<div class="sample">
+<div class="sampletop"><span>Phân loại ảnh</span><small>Dữ liệu minh họa</small></div>
+<div class="files" aria-live="polite">
+<div><b>IMG_01</b><span>CAM 07.2</span></div>
+<div><b>IMG_02</b><span>CAM 07.1</span></div>
+<div><b>IMG_03</b><span>CAM 07.3</span></div>
+<div><b>IMG_04</b><span>CAM 0?.1</span></div>
+</div>
+<button type="button" id="group" aria-pressed="false">Thử gom ảnh theo mã</button>
+<div class="print-only">Kết quả mẫu &nbsp; · &nbsp; 3 ảnh cùng thiết bị, 1 mã cần kiểm tra.</div>
+</div>
+<figcaption>Minh họa bước sau khi đọc mã, dùng bốn tên ảnh giả lập.</figcaption>
+</figure>
+<div class="story">
+<div class="tech">Python · PaddleOCR · Word · Excel</div>
+<h3>Ảnh cho báo cáo bảo trì</h3>
+<p>Một phụ lục Word em soạn có 435 bộ, mỗi bộ 3 ảnh. Để tránh dò từng tệp, em dùng AI hỗ trợ viết chương trình đọc ký tự trên ảnh (OCR) và gom ảnh theo thiết bị.</p>
+<p><strong>Quy tắc em đặt.</strong> Chỉ đọc dòng cuối ở góc phải dưới. Phân nhóm theo tháp, tầng và mã thiết bị. Với tầng dùng chung, em quy định khi nào gộp mã, khi nào tách riêng.</p>
+<p><strong>Cách em kiểm tra.</strong> Chương trình tách các mã khó đọc để em kiểm tra. Em đối chiếu với danh sách đợt trước và phát hiện một camera bị xếp sai vị trí trong Word. Riêng bước đọc và xếp ảnh mất khoảng <strong>30–60 phút</strong> mỗi đợt, tùy số ảnh.</p>
+</div>
+</article>
+</section>
+<div class="folio print-only"><a href="https://thienphuc132003.github.io/MIRROR-Future-/">Xem hồ sơ trực tuyến và thử gom ảnh theo mã ↗</a> <span>01 / 02</span></div>
+<section id="thu">
+<h2>Bản thử và dự án khác</h2>
+<p class="hint">Mở từng dự án để xem phần em thực hiện và những gì còn cần kiểm chứng.</p>
+<details><summary><span>Tra cứu thiết bị và địa chỉ IP</span><small>Bản thử nội bộ</small></summary>
+<div class="extra">
+<div><p>Khi bàn giao, kỹ thuật viên cần biết thiết bị nối vào cổng nào. Em đề xuất giao diện giống Excel, cho chọn cột nhập và thêm cột riêng theo công trình.</p><p>Bản thử hỗ trợ tra theo mã, IP hoặc số sê-ri, lưu lịch sử đổi dây và cảnh báo trùng IP. Cần kiểm thử thêm với nhân viên trước khi dùng dữ liệu thật.</p></div>
+<div class="lookup"><small>Ví dụ tra cứu · Dữ liệu mẫu</small><b>CAM-07</b><span>Tầng 2 &nbsp; / &nbsp; Sảnh</span><span>Switch 02 &nbsp; → &nbsp; Cổng 08</span></div>
+</div></details>
+<details><summary><span>InfraPlan và Camera Lab</span><small>Thử nghiệm kỹ thuật</small></summary>
+<div class="extra"><div><p>Em dùng AI dựng InfraPlan để thử vị trí thiết bị trên mặt bằng, xem góc camera và xuất bảng vật tư. Vùng phủ Wi-Fi cần đo lại tại hiện trường.</p><p>Em đề xuất Camera Lab để kiểm tra camera nhiều hãng qua ONVIF và RTSP trên cùng giao diện. Hiện em mới thử với thiết bị mô phỏng.</p></div>
+<img src="assets/plan.webp" alt="InfraPlan bố trí camera và Wi-Fi trên mặt bằng giả lập"></div></details>
+<details><summary><span>Elysian Wedding</span><small>Website giới thiệu dịch vụ</small></summary>
+<div class="extra"><div><p>Người đặt làm muốn giới thiệu dịch vụ cưới qua các bộ ảnh. Em dùng AI dựng nhiều phương án, chọn bố cục để ảnh kể câu chuyện của buổi lễ rồi điều chỉnh theo phản hồi về cách trình bày và chuyển động khi cuộn.</p><a href="https://thienphuc132003.github.io/Phuc-Portfolio/elysian.html" class="textlink" target="_blank" rel="noopener">Xem dự án <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+<img src="assets/elysian.webp" alt="Trang Elysian Wedding với ảnh cưới bên cạnh lời giới thiệu"></div></details>
+<details><summary><span>GiaSuVLU</span><small>Đồ án nhóm · 2025</small></summary>
+<div class="extra"><div><p>Em thiết kế luồng tìm gia sư theo môn, giá và đánh giá, viết giao diện React rồi kết nối API. Bạn cùng nhóm phụ trách cơ sở dữ liệu và API.</p><p>Đăng nhập bằng email trường qua Microsoft từng hoạt động. Phần học qua Zoom và thanh toán dừng ở mức thử nghiệm.</p></div>
+<img src="assets/tutor.webp" alt="Giao diện tìm kiếm gia sư dành cho sinh viên Văn Lang"></div></details>
+</section>
+<section id="cach-lam"><h2>Cách em làm việc với AI</h2>
+<div class="process"><div><h3>Xác định việc cần làm</h3><p>Em bắt đầu bằng một ví dụ thật, chỉ ra đầu vào, kết quả cần nhận và trường hợp dễ sai, như hai tầng dùng chung mã.</p></div>
+<div><h3>Làm thử trên mẫu nhỏ</h3><p>Em chọn công cụ theo việc và chi phí. AI hỗ trợ viết phần lớn mã cho các công cụ mới. Em thử từng phần và yêu cầu sửa khi kết quả lệch quy tắc.</p></div>
+<div><h3>Kiểm tra như người dùng</h3><p>Em dùng thử trên thiết bị phù hợp, so với hồ sơ cũ hoặc yêu cầu ban đầu. Với dữ liệu chưa rõ nghĩa, em hỏi lại kỹ sư phụ trách.</p></div></div>
+</section>
+<section id="mirror"><h2>Em có thể hỗ trợ gì tại MIRROR?</h2><div>
+<p>Em đề xuất vị trí <strong>hỗ trợ vận hành phần mềm và tự động hóa</strong>, tập trung kiểm tra website và giảm thao tác lặp lại cho đội tư vấn.</p>
+<p>Em sẽ thử đặt lịch đến Lounge trên điện thoại và máy tính bằng dữ liệu mẫu, đối chiếu giờ hẹn với phía tư vấn, ghi lại các bước gây lỗi và kiểm tra lại sau khi sửa.</p>
+<a class="btn" href="Thien-Phuc-Phan-mem.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Tải hồ sơ PDF</a></div>
+</section>
+<div class="folio print-only">Trịnh Văn Thiên Phúc &nbsp; / &nbsp; MIRROR Future Diamond <span>02 / 02</span></div>
+</div>
+</main>
+<footer class="wrap"><a class="name" href="#dau"><img src="assets/mark.svg" alt="" width="30" height="28">Thiên Phúc</a><a class="textlink" href="#dau">Về đầu trang <svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#down"/></svg></a></footer>
+<script>
+const button = document.querySelector('#group')
+const files = document.querySelector('.files')
+const original = files.innerHTML
+button.addEventListener('click', () => {
+  const grouped = button.getAttribute('aria-pressed') !== 'true'
+  files.innerHTML = grouped
+    ? '<div><b>CAM 07 · 3 ảnh</b><span>IMG_02, IMG_01, IMG_03</span></div><div><b>Cần kiểm tra</b><span>IMG_04 · Mã 0?</span></div>'
+    : original
+  button.setAttribute('aria-pressed', grouped)
+  button.textContent = grouped ? 'Xem lại dữ liệu ban đầu' : 'Thử gom ảnh theo mã'
+})
+</script>
+</body></html>
