@@ -54,11 +54,15 @@ summary{padding:9px 0 6px;font-size:13pt}
 #video{break-before:page;border:none;padding:0}
 #video h2{margin:8px 0 17px}
 #video .case{display:flex;flex-direction:column;gap:14px}
-.cut{width:72%;margin:0 auto}
+.cut{width:60%;margin:0 auto}
 .cut figcaption{display:block;font-size:9pt;margin-top:6px}
-.pipeline{margin:20px 0}
+.pipeline{margin:16px 0}
 .count{padding:15px 20px;gap:22px}
 .count strong{font-size:22pt}
-.related h3{font-size:14pt;margin:21px 0 10px}
-.related p+p{margin-top:8px}
-
+.english{font-size:9.5pt;margin-top:10px}
+#phim-sltech{padding:14px 0 0;border:none}
+#phim-sltech h2{font-size:16pt;margin-bottom:10px}
+.filmwork{font-size:9.4pt;gap:3%;align-items:start}
+.filmwork p+p{margin-top:6px}
+.edit{padding:12px 14px;border-radius:10px}
+.edit h3{font-size:11pt;margin-bottom:6px}
