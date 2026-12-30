@@ -16,11 +16,11 @@ h2{font-size:19pt;margin:0 0 20px}
 h3{font-size:16pt;margin:5px 0 10px}
 section[id]{padding:30px 0 0}
 .story p{line-height:1.5}
-.case,.extra,#mirror{gap:4%}
+.case,.extra{gap:4%}
 .case{grid-template-columns:37% 59%}
 .reverse figure{order:0}
-.story p,.extra p,.process p,#mirror p{font-size:10pt}
-.story p+p,.extra p+p,#mirror p+p{margin-top:8px}
+.story p,.extra p,.process p{font-size:10pt}
+.story p+p,.extra p+p{margin-top:8px}
 .case+.case{margin-top:24px;padding-top:24px}
 .screen,.ocr{padding:14px;border-radius:9px}
 .sample{padding:11px}
@@ -43,13 +43,10 @@ summary{padding:9px 0 6px;font-size:13pt}
 .lookup small{font-size:7pt}
 .extra .textlink,.story .textlink{margin-top:8px}
 #cach-lam{padding-top:16px}
-#cach-lam h2,#mirror h2{font-size:16pt;margin-bottom:12px}
+#cach-lam h2{font-size:16pt;margin-bottom:12px}
 .process{gap:3%}
 .process h3{font-size:10.5pt;margin:0 0 7px}
 .process p{font-size:9.4pt}
-#mirror{display:block;padding:16px;margin:14px 0 0;border-radius:10px}
-#mirror h2{margin-bottom:8px}
-#mirror p{font-size:9.6pt}
 
 #video{break-before:page;border:none;padding:0}
 #video h2{margin:8px 0 17px}
